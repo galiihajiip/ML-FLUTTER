@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549075534666",
+    "project_id": "coplace-2e679",
+    "storage_bucket": "coplace-2e679.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549075534666:android:51c79bb439bc343fd637b3",
+        "android_client_info": {
+          "package_name": "com.galihaji.food_recognizer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdB73eHVUuKKedDk651cC4RxW3C0ZEYYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
